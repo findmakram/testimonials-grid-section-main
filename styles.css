@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Barlow Semi Condensed', sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-auto-flow: row;
+    grid-template-areas:
+        "card-1 card-1 card-2 card-3"
+        "card-4 card-5 card-5 card-3";
+}
+
+.card-1 {
+    grid-area: card-1;
+    background-color: blueviolet;
+    color: white;
+}
+
+.card-2 {
+    grid-area: card-2;
+    background-color: darkgray;
+    color: white;
+}
+
+.card-4 {
+    grid-area: card-4;
+    background-color: whitesmoke;
+}
+
+.card-5 {
+    grid-area: card-5;
+    background-color: navy;
+    color: white;
+}
+
+.card-3 {
+    grid-area: card-3;
+    background-color: whitesmoke;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+main {
+    max-width: 1110px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+section {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+}
+
+img {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border: 1px solid #fff;
+    margin-right: 15px;
+}
+
+.name {
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.status {
+    font-size: 0.8rem;
+}
+
+.feedback {
+    font-weight: bold;
+    margin: 15px 0;
+    font-size: 1rem;
+}
+
+.quote {
+    font-size: 0.8rem;
+    line-height: 1.4;
+}
